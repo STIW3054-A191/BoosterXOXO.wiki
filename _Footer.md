@@ -12,4 +12,6 @@
 
 1. Vogella(2019) JGit - Tutorial. Retrieved from https://www.vogella.com/tutorials/JGit/article.html
 
-2. https://www.programcreek.com/java-api-examples/?api=org.eclipse.jgit.api.CloneCommand
+2. https://www.programcreek.com/java-api-examples/?api=org.eclipse.jgit.api.CloneCommand  
+
+3. http://github-api.kohsuke.org/
